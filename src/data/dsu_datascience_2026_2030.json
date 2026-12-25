@@ -1,0 +1,1417 @@
+{
+  "university": "Dayananda Sagar University",
+  "program": "B.Tech CSE (Data Science)",
+  "admission_batch": "2026-2030",
+  "source_filename": "Scheme&Syllabus 2026-2030(2).docx",
+  "degree_total_credits": 160,
+  "semester_groups": [
+    {
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "credit_total": 21,
+      "course_count": 9,
+      "graded_course_count": 8
+    },
+    {
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "credit_total": 19,
+      "course_count": 9,
+      "graded_course_count": 8
+    },
+    {
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "credit_total": 21,
+      "course_count": 9,
+      "graded_course_count": 8
+    },
+    {
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "credit_total": 19,
+      "course_count": 9,
+      "graded_course_count": 8
+    },
+    {
+      "semester": 3,
+      "cycle": null,
+      "credit_total": 21,
+      "course_count": 8,
+      "graded_course_count": 7
+    },
+    {
+      "semester": 4,
+      "cycle": null,
+      "credit_total": 22,
+      "course_count": 8,
+      "graded_course_count": 8
+    },
+    {
+      "semester": 5,
+      "cycle": null,
+      "credit_total": 21,
+      "course_count": 8,
+      "graded_course_count": 7
+    },
+    {
+      "semester": 6,
+      "cycle": null,
+      "credit_total": 20,
+      "course_count": 8,
+      "graded_course_count": 7
+    },
+    {
+      "semester": 7,
+      "cycle": null,
+      "credit_total": 19,
+      "course_count": 6,
+      "graded_course_count": 6
+    },
+    {
+      "semester": 8,
+      "cycle": null,
+      "credit_total": 17,
+      "course_count": 4,
+      "graded_course_count": 4
+    }
+  ],
+  "courses": [
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Linear Algebra and Data Foundations",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Engineering Physics (Computer Science Cluster)",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Computational Thinking & Programming Using Python",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Foundations of AI & Authentic Intelligence",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Engineering Science Course - I (Computer Science Cluster) Introduction to Electrical & Electronics Engineering",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Engineering Communication & Technical Writing",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Biology for Engineers",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Kannada Kali / Manasu",
+      "credits": 1,
+      "assessment_type": "internal only",
+      "cie_max": 50,
+      "see_max": null,
+      "total_marks": 50,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Physics Cycle",
+      "subject_name": "Cognitive and Technical Skills (CTS)-I",
+      "credits": null,
+      "assessment_type": "pass/fail",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": null,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Linear Algebra and Data Foundations",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Engineering Chemistry (Computer Science Cluster)",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Engineering Graphics & Generative Design",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Human-Centered Design, Ethics & Values",
+      "credits": 2,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Engineering Science Course I (Computer Science Cluster) - Introduction to C Programming",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Design Studio I: Engineering Problem Solving",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Environmental Science",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Indian Constitution & Law",
+      "credits": 1,
+      "assessment_type": "internal only",
+      "cie_max": 50,
+      "see_max": null,
+      "total_marks": 50,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 1,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Cognitive and Technical Skills (CTS)-I",
+      "credits": null,
+      "assessment_type": "pass/fail",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": null,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Calculus & Mathematical Modelling",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Engineering Physics (Computer Science Cluster)",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Computational Thinking & Programming Using Python",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Foundations of AI & Authentic Intelligence",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Engineering Science Course - I (Computer Science Cluster) Introduction to Electrical & Electronics Engineering",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Engineering Communication & Technical Writing",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Biology for Engineers",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Kannada Kali / Manasu",
+      "credits": 1,
+      "assessment_type": "internal only",
+      "cie_max": 50,
+      "see_max": null,
+      "total_marks": 50,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Physics Cycle",
+      "subject_name": "Cognitive and Technical Skills (CTS)-II",
+      "credits": null,
+      "assessment_type": "pass/fail",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": null,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Calculus & Mathematical Modelling",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Engineering Chemistry (Computer Science Cluster)",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Engineering Graphics & Generative Design",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Human-Centered Design, Ethics & Values",
+      "credits": 2,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Engineering Science Course II (Computer Science Cluster) - Introduction to C Programming",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Design Studio I: Engineering Problem Solving",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Environmental Science",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Indian Constitution & Law",
+      "credits": 1,
+      "assessment_type": "internal only",
+      "cie_max": 50,
+      "see_max": null,
+      "total_marks": 50,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 2,
+      "cycle": "Chemistry Cycle",
+      "subject_name": "Cognitive and Technical Skills (CTS)-II",
+      "credits": null,
+      "assessment_type": "pass/fail",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": null,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "Applied Statistics & Stochastic Processes",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "Data Structures",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "Computer Organization and Architecture",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "IoT and Sensor Systems",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "Database Management System",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "Sustainability Engineering & Environmental Social and Governance",
+      "credits": 2,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "Skill Enhancement Course I (Choice of Courses)",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": "skill_enhancement_I"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 3,
+      "cycle": null,
+      "subject_name": "Cognitive and Technical Skills (CTS)-III",
+      "credits": null,
+      "assessment_type": "unallocated assessment",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": null,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Differential Equations & Optimization",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Introduction to Data Science",
+      "credits": 2,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Design and Analysis of Algorithms",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Machine Learning",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Operating systems",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Design Studio II-(AI Enabling System)",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Skill Enhancement Course II",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": "skill_enhancement_II"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 4,
+      "cycle": null,
+      "subject_name": "Liberal Studies",
+      "credits": 2,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "liberal_studies"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Responsible AI, Ethics & Policy",
+      "credits": 2,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Multimodal AI for Data Science",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Big Data Analytics",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Deep Learning Essentials",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Theory of Computation with Compiler Design",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Design Studio III: Innovation, Design Thinking & IP",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Professional Elective I / MOOC",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "professional_elective_I"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 5,
+      "cycle": null,
+      "subject_name": "Cognitive and Technical Skills (CTS)-IV",
+      "credits": null,
+      "assessment_type": "unallocated assessment",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": null,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "Sustainable Software Engineering",
+      "credits": 2,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "CUDA for High Performance Computing",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "Cloud Data Engineering",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "Computer Networks",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "Professional Elective II / MOOC",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "professional_elective_II"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "Minor Project (CoE-based / Start-up / Research Track)",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "Open Elective I",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "open_elective_I"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 6,
+      "cycle": null,
+      "subject_name": "Cognitive and Technical Skills (CTS)-V",
+      "credits": null,
+      "assessment_type": "unallocated assessment",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": null,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 7,
+      "cycle": null,
+      "subject_name": "Entrepreneurial Finance & Deep Tech Start-ups",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 7,
+      "cycle": null,
+      "subject_name": "Principles of DEVOPS & MLOPS",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 7,
+      "cycle": null,
+      "subject_name": "Professional Elective III",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "professional_elective_III"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 7,
+      "cycle": null,
+      "subject_name": "Professional Elective IV",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "professional_elective_IV"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 7,
+      "cycle": null,
+      "subject_name": "Open Elective II",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "open_elective_II"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 7,
+      "cycle": null,
+      "subject_name": "Capstone Project I",
+      "credits": 4,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 8,
+      "cycle": null,
+      "subject_name": "Professional Elective V / MOOC",
+      "credits": 3,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": "professional_elective_V"
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 8,
+      "cycle": null,
+      "subject_name": "Leadership, Policy & Authentic Intelligence",
+      "credits": 2,
+      "assessment_type": "unallocated assessment",
+      "cie_max": null,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 8,
+      "cycle": null,
+      "subject_name": "Internship (Industry / Research / CoE based)",
+      "credits": 2,
+      "assessment_type": "internal only",
+      "cie_max": 100,
+      "see_max": null,
+      "total_marks": 100,
+      "choice_group": null
+    },
+    {
+      "branch": "CSE (Data Science)",
+      "admission_batch": "2026-2030",
+      "semester": 8,
+      "cycle": null,
+      "subject_name": "Capstone Project Phase II",
+      "credits": 10,
+      "assessment_type": "CIE + SEE",
+      "cie_max": 60,
+      "see_max": 40,
+      "total_marks": 100,
+      "choice_group": null
+    }
+  ],
+  "elective_choices": {
+    "skill_enhancement_I": {
+      "semester": 3,
+      "options": [
+        {
+          "subject_name": "JAVA Programming"
+        },
+        {
+          "subject_name": "BI Tools"
+        },
+        {
+          "subject_name": "No Coding/Low Coding Development"
+        }
+      ]
+    },
+    "skill_enhancement_II": {
+      "semester": 4,
+      "options": [
+        {
+          "subject_name": "R Programming"
+        },
+        {
+          "subject_name": "MATLAB for Data science"
+        },
+        {
+          "subject_name": "Research ethics and Technical writing"
+        },
+        {
+          "subject_name": "Full Stack Development"
+        }
+      ]
+    },
+    "liberal_studies": {
+      "semester": 4,
+      "options": [
+        {
+          "subject_name": "Introduction to Japanese Language"
+        },
+        {
+          "subject_name": "Introduction to German Language"
+        },
+        {
+          "subject_name": "Law for Engineers"
+        },
+        {
+          "subject_name": "Introduction to Painting"
+        },
+        {
+          "subject_name": "Vedic Mathematics"
+        },
+        {
+          "subject_name": "Fundamentals of Critical Thinking"
+        },
+        {
+          "subject_name": "Cyber Crimes, Policies & Laws"
+        },
+        {
+          "subject_name": "Introduction to Film Studies"
+        },
+        {
+          "subject_name": "Practicing Yoga & Meditation"
+        },
+        {
+          "subject_name": "Universal Human Values"
+        },
+        {
+          "subject_name": "Data Governance"
+        }
+      ]
+    },
+    "mooc_list": {
+      "semester": null,
+      "options": [
+        {
+          "subject_name": "Soft Skill Development (NPTEL)"
+        },
+        {
+          "subject_name": "Enhancing Soft Skills and Personality"
+        }
+      ]
+    },
+    "open_elective_I": {
+      "semester": 6,
+      "options": [
+        {
+          "subject_name": "Statistical Computing for Data Science"
+        },
+        {
+          "subject_name": "Data Analytics for Decision Making"
+        },
+        {
+          "subject_name": "Smart Cities & Urban Data Analytics"
+        },
+        {
+          "subject_name": "R Programming for Data Analytics"
+        }
+      ]
+    },
+    "open_elective_II": {
+      "semester": 7,
+      "options": [
+        {
+          "subject_name": "Data Exploration Using R"
+        },
+        {
+          "subject_name": "MATLAB for Data Science"
+        },
+        {
+          "subject_name": "Social Media Analytics"
+        },
+        {
+          "subject_name": "Industrial Data Analytics"
+        }
+      ]
+    },
+    "professional_elective_I": {
+      "semester": 5,
+      "options": [
+        {
+          "domain": "GEN AI (DLI Mapped)",
+          "subject_name": "NLP"
+        },
+        {
+          "domain": "Data Science Applications (COE Mapped)",
+          "subject_name": "Optimization Techniques for Data Science"
+        },
+        {
+          "domain": "AI+X",
+          "subject_name": "AI for Healthcare"
+        },
+        {
+          "domain": "Industrial AI (DLI Mapped)",
+          "subject_name": "AI for Industry 5.0"
+        },
+        {
+          "domain": "Data Security",
+          "subject_name": "Cryptography and Network Security"
+        }
+      ],
+      "mooc_alternative_mentioned_in_scheme": true
+    },
+    "professional_elective_II": {
+      "semester": 6,
+      "options": [
+        {
+          "domain": "GEN AI (DLI Mapped)",
+          "subject_name": "Generative AI and LLM"
+        },
+        {
+          "domain": "Data Science Applications (COE Mapped)",
+          "subject_name": "Data-Driven Recommendation Systems"
+        },
+        {
+          "domain": "AI+X",
+          "subject_name": "AI for Agriculture"
+        },
+        {
+          "domain": "Industrial AI (DLI Mapped)",
+          "subject_name": "Industrial Digital Twin Technology"
+        },
+        {
+          "domain": "Data Security",
+          "subject_name": "Cloud Data Security"
+        }
+      ],
+      "mooc_alternative_mentioned_in_scheme": true
+    },
+    "professional_elective_III": {
+      "semester": 7,
+      "options": [
+        {
+          "domain": "GEN AI (DLI Mapped)",
+          "subject_name": "Multimodal RAG Systems"
+        },
+        {
+          "domain": "Data Science Applications (COE Mapped)",
+          "subject_name": "Immersive Data Science"
+        },
+        {
+          "domain": "AI+X",
+          "subject_name": "AI for FinTech & Risk Analytics"
+        },
+        {
+          "domain": "Industrial AI (DLI Mapped)",
+          "subject_name": "Embedded AI System & Edge Deployment"
+        },
+        {
+          "domain": "Data Security",
+          "subject_name": "Information security"
+        }
+      ]
+    },
+    "professional_elective_IV": {
+      "semester": 7,
+      "options": [
+        {
+          "domain": "GEN AI (DLI Mapped)",
+          "subject_name": "Agentic AI"
+        },
+        {
+          "domain": "Data Science Applications (COE Mapped)",
+          "subject_name": "AI for Cybersecurity Analytics"
+        },
+        {
+          "domain": "AI+X",
+          "subject_name": "Geo-Spatial AI"
+        },
+        {
+          "domain": "Industrial AI (DLI Mapped)",
+          "subject_name": "Scalable Enterprise AI"
+        },
+        {
+          "domain": "Data Security",
+          "subject_name": "Blockchain Technology"
+        }
+      ]
+    },
+    "professional_elective_V": {
+      "semester": 8,
+      "options": [
+        {
+          "domain": "GEN AI (DLI Mapped)",
+          "subject_name": "Explainable AI"
+        },
+        {
+          "domain": "Data Science Applications (COE Mapped)",
+          "subject_name": "Autonomous System"
+        },
+        {
+          "domain": "AI+X",
+          "subject_name": "Supply Chain AI"
+        },
+        {
+          "domain": "Industrial AI (DLI Mapped)",
+          "subject_name": "Enterprise Deployment"
+        },
+        {
+          "domain": "Data Security",
+          "subject_name": "Adversarial Machine learning"
+        }
+      ],
+      "mooc_alternative_mentioned_in_scheme": true
+    }
+  },
+  "optional_tracks": {
+    "minor": {
+      "total_credits": 18,
+      "courses": [
+        {
+          "semester": 4,
+          "subject_name": "AI-Driven Data Engineering",
+          "credits": 3
+        },
+        {
+          "semester": 5,
+          "subject_name": "GPU Accelerated Data Mining",
+          "credits": 3
+        },
+        {
+          "semester": 6,
+          "subject_name": "High-Performance Big Data Analytics",
+          "credits": 3
+        },
+        {
+          "semester": 7,
+          "subject_name": "Deep Learning for AI",
+          "credits": 3
+        },
+        {
+          "semester": 8,
+          "subject_name": "Data Science Project DGX Cluster",
+          "credits": 6
+        }
+      ]
+    },
+    "honors": {
+      "total_credits": 18,
+      "courses": [
+        {
+          "semester": 5,
+          "subject_name": "Applied Deep Learning for Computer Vision Systems",
+          "credits": 3
+        },
+        {
+          "semester": 6,
+          "subject_name": "Accelerated Data Processing & Engineering",
+          "credits": 3
+        },
+        {
+          "semester": 6,
+          "subject_name": "Deep Learning for Autonomous & Video Analytics Systems",
+          "credits": 3
+        },
+        {
+          "semester": 7,
+          "subject_name": "Scalable AI Model Training & Optimization",
+          "credits": 3
+        },
+        {
+          "semester": 7,
+          "subject_name": "Conversational AI Systems & Intelligent Assistants",
+          "credits": 3
+        },
+        {
+          "semester": 8,
+          "subject_name": "Cybersecurity Analytics using AI & Deep Learning",
+          "credits": 3
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Source: supplied Scheme&Syllabus 2026-2030(2).docx. This is a batch-specific scheme, not a replacement for earlier-batch data.",
+    "Semester 1 and 2 each list both cycles; a student takes one cycle per semester and takes the other cycle in the other semester. The degree credit total is 160.",
+    "Pass/fail courses have null numerical credit and marks, and are not used in numeric SGPA calculations.",
+    "Electives are choice slots, not additional simultaneous courses; select only the applicable options. The separate MOOC list is stored without assigning it to a particular elective slot beyond what is explicitly shown in the scheme.",
+    "CIE and SEE maxima are as printed in the scheme, not raw exam maxima. MSE and CIA sub-component weights and raw marks have not been extracted exhaustively; do not assume the previous website split.",
+    "Kannada and Indian Constitution & Law are stated as out of 50 in the scheme; grade normalization needs confirmation.",
+    "Semester VIII Leadership, Policy & Authentic Intelligence has total marks 100 but no CIE/SEE split in the scheme; do not infer an assessment breakdown.",
+    "Minors and honors are additional optional 18-credit tracks, not included in the standard 160-credit degree total.",
+    "Subject codes intentionally omitted."
+  ]
+}

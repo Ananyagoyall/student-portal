@@ -1,0 +1,166 @@
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #172554;
+  background: #f3f6fb;
+  color-scheme: light;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #eef2ff,
+    #f8fafc
+  );
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 750;
+  letter-spacing: -1px;
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #172554;
+}
+
+h2 {
+  font-size: 24px;
+  color: #172554;
+}
+
+h3 {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+input,
+select {
+  font-family: inherit;
+  font-size: 15px;
+  width: 100%;
+  background: #ffffff;
+  color: #172554;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px #4f46e520;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+}
+
+/* Semester cards */
+
+#root section {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+#root section > h2,
+#root section > p {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+#root section > div {
+  min-width: 0;
+  background: white;
+  border-color: #dbe3ef !important;
+  border-radius: 16px !important;
+  margin-bottom: 0 !important;
+  box-shadow: 0 4px 16px #1725540a;
+  transition: box-shadow 0.2s;
+}
+
+#root section > div:hover {
+  box-shadow: 0 6px 24px #17255415;
+}
+
+#root section > div > h3:first-child {
+  color: #172554;
+  margin-top: 0;
+}
+
+#root section > div h3:not(:first-child) {
+  color: #4338ca;
+  background: #eef2ff;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* Final SGPA result */
+
+#root section > div:last-child {
+  grid-column: 1 / -1;
+  background: #172554;
+  border: none !important;
+  color: white;
+  padding: 30px !important;
+}
+
+#root section > div:last-child h1 {
+  color: white;
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+#root section > div:last-child h2 {
+  color: #c7d2fe;
+}
+
+#root section > div:last-child p {
+  color: #cbd5e1;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 650px) {
+  #root section {
+    grid-template-columns: 1fr;
+  }
+
+  #root > div {
+    padding: 18px !important;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}

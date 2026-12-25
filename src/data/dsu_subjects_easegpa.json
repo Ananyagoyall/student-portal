@@ -1,0 +1,177 @@
+{
+  "branches": [
+    "CSE",
+    "CST",
+    "AI & ML",
+    "Cyber Security",
+    "CSME",
+    "ECE",
+    "CSE (AI & Robotics)",
+    "CS (DS)"
+  ],
+  "patterns": {
+    "0": {
+      "mseWeight": 30,
+      "ciaMax": 30,
+      "ciaWeight": 30,
+      "seeMax": 80
+    },
+    "1": {
+      "mseWeight": 20,
+      "ciaMax": 40,
+      "ciaWeight": 40,
+      "seeMax": 80
+    },
+    "2": {
+      "ciaMax": 100,
+      "seeMax": 0
+    },
+    "3": {
+      "ciaMax": 50,
+      "ciaWeight": 100,
+      "seeMax": 0
+    },
+    "4": {
+      "mseWeight": 30,
+      "ciaMax": 40,
+      "ciaWeight": 30,
+      "seeMax": 80
+    },
+    "5": {
+      "ciaMax": 50,
+      "seeMax": 0,
+      "normalizationVerified": false
+    }
+  },
+  "semesters": {
+    "1": {
+      "Physics Cycle": [
+        ["Linear Algebra And Data Foundations", 3, 0],
+        ["Engineering Physics", 4, 1],
+        ["Computation Thinking & Programming Using Python", 3, 1],
+        ["Foundation of AI & Authentic Intelligence", 3, 0],
+        ["Introduction to Electrical and Electronic Engineering", 3, 0],
+        ["Engineering Communication & Technical Writing", 2, 2],
+        ["Biology for Engineers", 2, 2],
+        ["Kannada Kali/Manasu", 1, 3]
+      ],
+      "Chemistry Cycle": [
+        ["Linear Algebra and Data Foundations", 3, 0],
+        ["Engineering Chemistry", 3, 1],
+        ["Engineering Graphics & Generative Design", 3, 1],
+        ["Introduction to C Programming", 3, 0],
+        ["Environmental Science", 2, 2],
+        ["Human-Centered Design, Ethics & Values", 2, 2],
+        ["Indian Constitution & Law", 1, 3]
+      ]
+    },
+    "2": {},
+    "3": {
+      "CSE": [
+        ["Applied Statistics & Stochastic Processes", 3, 0],
+        ["Data Structures and Algorithms", 4, 1],
+        ["Digital Logic Design", 4, 1],
+        ["Database Management System", 4, 1],
+        ["Discrete Mathematics and Graph Theory", 2, 0],
+        ["Foundations of AI & Authentic Intelligence", 3, 0],
+        ["Skill Enhancement Course", 2, 2]
+      ],
+      "CST": [
+        ["Applied Statistics and Stochastic Processes", 3, 0],
+        ["Data Structures", 3, 1],
+        ["Logic Design and Computer Organization Architecture", 3, 0],
+        ["Database Management Systems", 4, 1],
+        ["Sensors, Systems and IOT Fundamentals", 4, 1],
+        ["Sustainable Engineering and ESG", 2, 0],
+        ["AI Powered Full Stack Web Development", 2, 2]
+      ],
+      "AI & ML": [
+        ["Applied Statistics & Stochastic Processes", 3, 0],
+        ["AI for Embedded Systems", 3, 0],
+        ["Computer Organization and Architecture", 3, 0],
+        ["Artificial Intelligence", 3, 0],
+        ["Principles of Database Management", 4, 4],
+        ["Data Structures", 4, 4],
+        ["Java", 2, 2]
+      ],
+      "Cyber Security": [
+        ["Applied Statistics and Stochastic Processes", 3, 0],
+        ["Data Structures and Algorithms", 4, 1],
+        ["Digital Logic and Computer Organization", 3, 1],
+        ["Computer Networks", 4, 1],
+        ["Cyber Security Essentials", 3, 0],
+        ["Sustainability Engineering", 2, 0],
+        ["Linux", 2, 2]
+      ],
+      "CSME": [
+        ["Applied Statistics & Stochastic Processes", 3, 0],
+        ["Data Structures and Algorithms", 4, 1],
+        ["Database Management System", 4, 1],
+        ["Introduction to Biomedical Signal Processing", 3, 0],
+        ["Discrete Mathematics and Graph Theory", 3, 0],
+        ["Sustainable Engineering and ESG", 2, 0],
+        ["Skill Enhancement Course", 2, 2]
+      ],
+      "ECE": [
+        ["Applied Statistics & Stochastic Processes", 3, 0],
+        ["Analog Electronics Circuits", 4, 1],
+        ["Digital Logic Design", 4, 1],
+        ["IoT-Enabled Sensor Engineering", 3, 0],
+        ["Discrete Mathematics and Graph Theory", 2, 0],
+        ["Computer Organisation & Architecture", 3, 0],
+        ["Skill Enhancement Course", 2, 2]
+      ],
+      "CSE (AI & Robotics)": [
+        ["Applied Statistics & Stochastic Processes", 3, 0],
+        ["Data Structures & Algorithm", 4, 1],
+        ["Database Management Systems", 4, 1],
+        ["AI Edge Devices", 3, 0],
+        ["Sensors, Systems & IoT Fundamentals", 3, 0],
+        ["Sustainability Engineering & ESG", 2, 0],
+        ["Git for Software Development and Collaboration", 2, 5],
+        ["Hydraulics and Pneumatics", 2, 5]
+      ],
+      "CS (DS)": [
+        ["Applied Statistics & Stochastic Processes", 3, 0],
+        ["Data Structures", 4, 1],
+        ["Database Management Systems", 4, 1],
+        ["Computer Organization and Architecture", 3, 0],
+        ["IoT and Sensor Systems", 3, 1],
+        ["Sustainability Engineering & Environmental Social and Governance", 2, 0],
+        ["Skill Enhancement Course", 2, 2]
+      ]
+    },
+    "4": {},
+    "5": {
+      "CSE": [
+        ["GPU Architecture & Programming", 4, 1],
+        ["Machine Learning", 4, 1],
+        ["AI-Driven Software Engineering", 3, 0],
+        ["Operating Systems", 3, 0],
+        ["Introduction to Data Science", 2, 0],
+        ["Automata Theory & Compiler Design", 2, 0],
+        ["Skill Enhancement Course", 3, 0]
+      ],
+      "Cyber Security": [
+        ["Introduction to Automata and Compiler Design", 4, 0],
+        ["Operating Systems", 4, 0],
+        ["Cryptography and Network Security", 4, 1],
+        ["Forensics Fundamentals", 3, 0],
+        ["Application Security", 3, 0],
+        ["Security Engineering and Cyber Defense", 3, 0],
+        ["Full Stack Development", 2, 2]
+      ],
+      "CS (DS)": [
+        ["Big Data Analytics", 4, 0],
+        ["Cloud Data Engineering", 4, 0],
+        ["Deep Learning", 4, 1],
+        ["Operating System", 3, 0],
+        ["Foundations of AI", 3, 0],
+        ["Natural Language Processing", 3, 0]
+      ]
+    },
+    "6": {},
+    "7": {},
+    "8": {}
+  }
+}
