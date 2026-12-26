@@ -296,3 +296,33 @@
   min-width: 0;
   text-align: left;
 }
+.pyq-contribution {
+  max-width: 600px;
+  margin: 24px auto;
+  padding: 25px;
+  background: #111827;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.pyq-contribution h3 {
+  color: white;
+  font-size: 24px;
+}
+
+.pyq-contribution a.pyq-contribute-button {
+  display: inline-block;
+  background: #4f46e5;
+  color: white;
+  padding: 14px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 15px 0;
+  transition: 0.2s;
+}
+
+.pyq-contribution a.pyq-contribute-button:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}

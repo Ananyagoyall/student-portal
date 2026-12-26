@@ -66,12 +66,33 @@ function PyqUpload() {
 
   // Enable uploads only during local development
   if (!import.meta.env.DEV) {
-    return (
+  return (
+    <div className="pyq-contribution">
+
+      <h3>Contribute a Question Paper</h3>
+
       <p>
-        Student uploads will be available after backend deployment.
+        Help your classmates by suggesting question
+        papers from authorized public sources.
       </p>
-    );
-  }
+
+      <a
+        className="pyq-contribute-button"
+        href="https://github.com/Ananyagoyall/student-portal/issues/new?template=pyq-submission.yml"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Contribute a Paper →
+      </a>
+
+      <p>
+        A GitHub account is required. Submissions
+        are public and reviewed before being added.
+      </p>
+
+    </div>
+  );
+}
 
   return (
     <form className="pyq-upload-form" onSubmit={handleUpload}>

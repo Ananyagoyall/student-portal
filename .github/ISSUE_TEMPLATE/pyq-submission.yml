@@ -1,0 +1,92 @@
+name: Contribute a PYQ
+description: Suggest a previous-year question paper
+title: "[PYQ] "
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your suggestion will be reviewed before
+        being added to the Student Portal.
+
+        This submission is public.
+        Do not share personal information or attach private PDFs.
+
+  - type: input
+    id: subject
+    attributes:
+      label: Subject Name
+      placeholder: Data Structures
+    validations:
+      required: true
+
+  - type: dropdown
+    id: branch
+    attributes:
+      label: Branch
+      options:
+        - CSE
+        - Data Science
+        - AIML
+        - Cyber Security
+        - AI & Data Science
+        - AI & Robotics
+        - CST
+        - ECE
+        - Mechanical Engineering
+        - Aerospace Engineering
+        - All Branches
+    validations:
+      required: true
+
+  - type: dropdown
+    id: semester
+    attributes:
+      label: Semester
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+        - "6"
+        - "7"
+        - "8"
+    validations:
+      required: true
+
+  - type: input
+    id: year
+    attributes:
+      label: Exam Year
+      placeholder: "2025"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: exam-type
+    attributes:
+      label: Exam Type
+      options:
+        - Mid Semester
+        - End Semester
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Authorized Public Paper Link
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have permission to share this link.
+          required: true
+        - label: This submission contains no private student information.
+          required: true
