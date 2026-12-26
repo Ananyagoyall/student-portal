@@ -207,11 +207,22 @@ downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
                 </a>
 
               </div>
-            ) : (
-              <p className="pyq-status">
-                PDF not added yet
-              </p>
-            )}
+            ) : paper.sourceUrl ? (
+  <div className="pyq-actions">
+    <a
+      className="pyq-preview"
+      href={paper.sourceUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Find on DSU Hub
+    </a>
+  </div>
+) : (
+  <p className="pyq-status">
+    PDF not added yet
+  </p>
+)}
 
           </div>
         ))}
