@@ -1,7 +1,7 @@
 
 import "./Home.css";
 
-function Home({ onOpenGpa }) {
+function Home({ onOpenGpa, onOpenAttendance }) {
   return (
     <main className="home-page">
       <div className="home-hero">
@@ -57,9 +57,12 @@ function Home({ onOpenGpa }) {
             many classes you need to reach 75%.
           </p>
 
-          <span className="coming-soon">
-            Coming soon
-          </span>
+          <button
+  className="primary-button"
+  onClick={onOpenAttendance}
+>
+  Open Attendance Calculator →
+</button>
         </article>
 
         <article className="feature-card">

@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Home from "./Home";
 import GpaPredictor from "./GpaPredictor";
+import AttendanceCalculator from "./AttendanceCalculator";
 
 function App() {
   const [page, setPage] = useState("home");
@@ -30,15 +31,29 @@ function App() {
           >
             GPA Predictor
           </button>
+
+          <button
+            className={page === "attendance" ? "active" : ""}
+            onClick={() => setPage("attendance")}
+          >
+            Attendance
+          </button>
         </nav>
       </header>
 
       <div hidden={page !== "home"}>
-        <Home onOpenGpa={() => setPage("gpa")} />
+        <Home
+          onOpenGpa={() => setPage("gpa")}
+          onOpenAttendance={() => setPage("attendance")}
+        />
       </div>
 
       <div hidden={page !== "gpa"}>
         <GpaPredictor />
+      </div>
+
+      <div hidden={page !== "attendance"}>
+        <AttendanceCalculator />
       </div>
     </div>
   );
