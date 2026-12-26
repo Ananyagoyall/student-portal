@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "subject": "Engineering Mathematics I",
+    "semester": 1,
+    "year": 2024,
+    "type": "End Semester",
+    "branch": null
+  },
+  {
+    "id": 2,
+    "subject": "Engineering Physics",
+    "semester": 1,
+    "year": 2024,
+    "type": "End Semester",
+    "branch": null
+  },
+  {
+    "id": 3,
+    "subject": "Engineering Chemistry",
+    "semester": 1,
+    "year": 2024,
+    "type": "End Semester",
+    "branch": null
+  },
+  {
+    "id": 4,
+    "subject": "Sample Paper - Demo",
+    "semester": 1,
+    "year": 2024,
+    "type": "End Semester",
+    "branch": "Data Science",
+    "file": "pyqs/test-paper.pdf"
+  }
+]

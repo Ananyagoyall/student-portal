@@ -1,7 +1,6 @@
-
 import "./Home.css";
 
-function Home({ onOpenGpa, onOpenAttendance }) {
+function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
   return (
     <main className="home-page">
       <div className="home-hero">
@@ -29,6 +28,7 @@ function Home({ onOpenGpa, onOpenAttendance }) {
       </h2>
 
       <div className="feature-grid">
+
         <article className="feature-card">
           <div className="feature-icon purple">📊</div>
 
@@ -58,11 +58,11 @@ function Home({ onOpenGpa, onOpenAttendance }) {
           </p>
 
           <button
-  className="primary-button"
-  onClick={onOpenAttendance}
->
-  Open Attendance Calculator →
-</button>
+            className="primary-button"
+            onClick={onOpenAttendance}
+          >
+            Open Attendance Calculator →
+          </button>
         </article>
 
         <article className="feature-card">
@@ -72,13 +72,17 @@ function Home({ onOpenGpa, onOpenAttendance }) {
 
           <p>
             Browse previous-year question papers
-            by branch and semester.
+            by branch, semester, year and exam type.
           </p>
 
-          <span className="coming-soon">
-            Coming soon
-          </span>
+          <button
+            className="primary-button"
+            onClick={onOpenPyq}
+          >
+            Explore PYQ Library →
+          </button>
         </article>
+
       </div>
     </main>
   );

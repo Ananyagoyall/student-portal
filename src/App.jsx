@@ -1,8 +1,8 @@
-
 import { useState } from "react";
 import Home from "./Home";
 import GpaPredictor from "./GpaPredictor";
 import AttendanceCalculator from "./AttendanceCalculator";
+import PyqLibrary from "./PyqLibrary";
 
 function App() {
   const [page, setPage] = useState("home");
@@ -38,6 +38,13 @@ function App() {
           >
             Attendance
           </button>
+
+          <button
+            className={page === "pyq" ? "active" : ""}
+            onClick={() => setPage("pyq")}
+          >
+            PYQ Library
+          </button>
         </nav>
       </header>
 
@@ -45,6 +52,7 @@ function App() {
         <Home
           onOpenGpa={() => setPage("gpa")}
           onOpenAttendance={() => setPage("attendance")}
+          onOpenPyq={() => setPage("pyq")}
         />
       </div>
 
@@ -54,6 +62,10 @@ function App() {
 
       <div hidden={page !== "attendance"}>
         <AttendanceCalculator />
+      </div>
+
+      <div hidden={page !== "pyq"}>
+        <PyqLibrary />
       </div>
     </div>
   );

@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+/server/node_modules/
+/server/uploads/
+/server/*.sqlite*
+/server/.env
+/server/.env.*
+/public/pyqs/test-paper.pdf
