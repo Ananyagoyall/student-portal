@@ -1,3 +1,4 @@
+import { API_BASE_URL } from "./api";
 import { useState, useEffect } from "react";
 import localPapers from "./data/pyqs.json";
 import PyqUpload from "./PyqUpload";
@@ -13,9 +14,9 @@ function PyqLibrary() {
 
   // Fetch approved papers from backend
   useEffect(() => {
-    if (!import.meta.env.DEV) return;
+    if (!API_BASE_URL) return;
 
-    fetch("http://127.0.0.1:3001/api/papers")
+    fetch(`${API_BASE_URL}/api/papers`)
       .then((res) => {
         if (!res.ok) {
           throw new Error("Failed to load papers");
@@ -27,19 +28,22 @@ function PyqLibrary() {
           data.map((paper) => ({
             ...paper,
             id: `db-${paper.id}`,
-            previewUrl: `http://127.0.0.1:3001/api/papers/${paper.id}/file`,
-            downloadUrl: `http://127.0.0.1:3001/api/papers/${paper.id}/file?download=1`
+            previewUrl: `${API_BASE_URL}/api/papers/${paper.id}/file`,
+downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
           }))
         );
       })
       .catch(console.error);
   }, []);
 
-  const papers = import.meta.env.DEV
-  ? [...approvedPapers, ...localPapers]
-  : localPapers.filter(
-      (paper) => paper.file !== "pyqs/test-paper.pdf"
-    );
+  const papers = [
+  ...approvedPapers,
+  ...localPapers.filter(
+    (paper) =>
+      import.meta.env.DEV ||
+      paper.file !== "pyqs/test-paper.pdf"
+  )
+];
 
   const branches = [
     ...new Set(

@@ -1,3 +1,4 @@
+import { API_BASE_URL } from "./api";
 import { useState } from "react";
 
 function PyqUpload() {
@@ -42,7 +43,7 @@ function PyqUpload() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:3001/api/papers",
+        `${API_BASE_URL}/api/papers`,
         {
           method: "POST",
           body: formData
@@ -65,7 +66,7 @@ function PyqUpload() {
   }
 
   // Enable uploads only during local development
-  if (!import.meta.env.DEV) {
+  if (!API_BASE_URL) {
   return (
     <div className="pyq-contribution">
 
