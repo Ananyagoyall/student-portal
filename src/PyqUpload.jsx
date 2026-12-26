@@ -69,31 +69,27 @@ function PyqUpload() {
   if (!API_BASE_URL) {
   return (
     <div className="pyq-contribution">
+      <h3>Upload a Question Paper</h3>
 
-      <h3>Contribute a Question Paper</h3>
-
-      <p>
-        Help your classmates by suggesting question
-        papers from authorized public sources.
-      </p>
+      <p>Help build our PYQ Library.</p>
 
       <a
         className="pyq-contribute-button"
-        href="https://github.com/Ananyagoyall/student-portal/issues/new?template=pyq-submission.yml"
+        href="https://docs.google.com/forms/d/e/1FAIpQLSeqqEtPh9EfCYQyr066yhAfmyW-XYfqZ9iaR-P62_lVrov1TA/viewform"
         target="_blank"
         rel="noopener noreferrer"
       >
-        Contribute a Paper →
+        Upload Question Paper ↑
       </a>
 
       <p>
-        A GitHub account is required. Submissions
-        are public and reviewed before being added.
+        Sign in with Google to submit your PDF.
+        All papers will be reviewed before publication.
       </p>
-
     </div>
   );
 }
+
 
   return (
     <form className="pyq-upload-form" onSubmit={handleUpload}>
