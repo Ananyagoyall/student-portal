@@ -228,3 +228,80 @@
     transform: none;
   }
 }
+/* Floating academic illustration */
+
+.home-hero {
+  padding-top: 25px;
+}
+
+.hero-illustration {
+  display: block;
+  width: 260px;
+  max-width: 65%;
+  height: auto;
+  margin: 0 auto 20px;
+  animation: floatStudy 4s ease-in-out 2;
+  filter: drop-shadow(0 12px 18px #4f46e520);
+}
+
+@keyframes floatStudy {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.hero-illustration:hover {
+  animation: floatStudy 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-illustration,
+  .hero-illustration:hover {
+    animation: none;
+  }
+}
+.home-hero {
+  padding-top: 10px;
+  padding-bottom: 35px;
+}
+
+.hero-illustration {
+  margin-bottom: 0;
+}
+
+.scroll-arrow {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #c7d2fe;
+  border-radius: 50%;
+  background: #e0e7ff;
+  color: #4f46e5;
+  font-size: 24px;
+  cursor: pointer;
+  animation: arrowBounce 2s ease-in-out 2;
+  transition: background 0.3s, color 0.3s;
+}
+
+.scroll-arrow:hover {
+  background: #4f46e5;
+  color: white;
+}
+
+@keyframes arrowBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-arrow {
+    animation: none;
+  }
+}

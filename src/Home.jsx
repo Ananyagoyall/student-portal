@@ -1,11 +1,16 @@
 import "./Home.css";
+import studyHero from "./assets/study-hero.png";
 function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
   return (
     <div className="home-page">
 
       {/* Homepage heading */}
       <div className="home-hero">
-
+<img
+  src={studyHero}
+  className="hero-illustration"
+  alt=""
+/>
         <h1>
           Your academic journey,
           <br />
