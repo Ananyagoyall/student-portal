@@ -155,6 +155,22 @@ downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
 
       </div>
 
+      <details className="pyq-contribute" style={{ marginTop: 0, marginBottom: "24px", padding: "20px" }}>
+
+        <summary style={{ cursor: "pointer", fontSize: "1.2rem", fontWeight: 700 }}>＋ Contribute a Question Paper</summary>
+
+        <PyqUpload />
+
+        <a
+          href="https://dsu-hub.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Browse the original DSU Hub library ↗
+        </a>
+
+      </details>
+
       <p className="pyq-count">
         Showing {filteredPapers.length} question paper records
       </p>
@@ -236,21 +252,7 @@ downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
         </div>
       )}
 
-      <div className="pyq-contribute">
-
-        <h2>Help build our library</h2>
-
-        <PyqUpload />
-
-        <a
-          href="https://dsu-hub.vercel.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Browse the original DSU Hub library ↗
-        </a>
-
-      </div>
+      
 
     </div>
   );
