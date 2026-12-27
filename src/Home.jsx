@@ -57,9 +57,7 @@ function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
         {/* GPA Predictor */}
         <article className="feature-card">
 
-          <div className="feature-icon purple">
-            📊
-          </div>
+          
 
           <h2>GPA Predictor</h2>
 
@@ -80,9 +78,7 @@ function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
         {/* Attendance Calculator */}
         <article className="feature-card">
 
-          <div className="feature-icon green">
-            📅
-          </div>
+          
 
           <h2>Attendance Calculator</h2>
 
@@ -102,10 +98,6 @@ function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
 
         {/* PYQ Library */}
         <article className="feature-card">
-
-          <div className="feature-icon orange">
-            📚
-          </div>
 
           <h2>PYQ Library</h2>
 

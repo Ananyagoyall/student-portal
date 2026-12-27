@@ -32,7 +32,7 @@
   border: 1px solid #e2e8f0;
   border-radius: 22px;
   padding: 28px;
-  box-shadow: 0 8px 30px #17255408;
+  box-shadow: 0 8px 30px #59382c08;
 }
 
 .attendance-form-header {
@@ -50,8 +50,8 @@
 }
 
 .attendance-reset {
-  color: #4f46e5;
-  background: #eef2ff;
+  color: #a84f30;
+  background: #fff7ed;
   padding: 8px 14px;
   font-weight: 600;
 }
@@ -74,7 +74,7 @@
 }
 
 .attendance-mode button.selected {
-  background: #4f46e5;
+  background: #a84f30;
   color: white;
 }
 
@@ -97,12 +97,12 @@
 
 .attendance-field input:focus {
   background: white;
-  border-color: #4f46e5;
+  border-color: #a84f30;
 }
 
 .attendance-note {
-  background: #eef2ff;
-  color: #4338ca;
+  background: #fff7ed;
+  color: #984529;
   border-radius: 12px;
   padding: 15px;
   font-size: 13px;
@@ -147,7 +147,7 @@
 
 .attendance-gauge-inner strong {
   font-size: 36px;
-  color: #172554;
+  color: #59382c;
   font-weight: 800;
 }
 
@@ -195,7 +195,7 @@
 }
 
 .attendance-stats strong {
-  color: #172554;
+  color: #59382c;
   font-size: 22px;
 }
 
@@ -204,14 +204,14 @@
   border-radius: 22px;
   background: linear-gradient(
     135deg,
-    #172554,
-    #3730a3
+    #59382c,
+    #803b24
   );
   color: white;
 }
 
 .attendance-recovery h2 {
-  color: #c7d2fe;
+  color: #edc4a8;
   font-size: 20px;
   margin-top: 0;
 }
@@ -223,7 +223,7 @@
 }
 
 .attendance-recovery p {
-  color: #e0e7ff;
+  color: #f5ddc9;
   font-size: 14px;
   margin-bottom: 0;
 }

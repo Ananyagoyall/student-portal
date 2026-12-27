@@ -10,7 +10,7 @@
 .portal-logo {
   font-size: 23px;
   font-weight: 800;
-  color: #172554;
+  color: #59382c;
   background: transparent;
 }
 
@@ -28,8 +28,8 @@
 }
 
 .portal-nav button.active {
-  background: #e0e7ff;
-  color: #4338ca;
+  background: #f5ddc9;
+  color: #984529;
 }
 
 .home-page {
@@ -52,7 +52,7 @@
 }
 
 .home-hero h1 span {
-  color: #4f46e5;
+  color: #a84f30;
 }
 
 .home-hero p {
@@ -64,7 +64,7 @@
 }
 
 .primary-button {
-  background: #4f46e5;
+  background: #a84f30;
   color: white;
   border-radius: 10px;
   padding: 13px 22px;
@@ -74,7 +74,7 @@
 }
 
 .primary-button:hover {
-  background: #3730a3;
+  background: #803b24;
 }
 
 .home-hero .primary-button {
@@ -99,7 +99,7 @@
   border: 1px solid #e2e8f0;
   border-radius: 20px;
   padding: 30px;
-  box-shadow: 0 8px 25px #17255408;
+  box-shadow: 0 8px 25px #59382c08;
   animation: softEntrance 0.7s ease backwards;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -139,7 +139,7 @@
 }
 
 .purple {
-  background: #ede9fe;
+  background: #d1fae5;
 }
 
 .green {
@@ -177,7 +177,7 @@
 @media (hover: hover) {
   .feature-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 12px 30px #17255412;
+    box-shadow: 0 12px 30px #59382c12;
   }
 
   .feature-card:hover .feature-icon {
@@ -241,7 +241,7 @@
   height: auto;
   margin: 0 auto 20px;
   animation: floatStudy 4s ease-in-out 2;
-  filter: drop-shadow(0 12px 18px #4f46e520);
+  filter: drop-shadow(0 12px 18px #a84f3020);
 }
 
 @keyframes floatStudy {
@@ -276,10 +276,10 @@
 .scroll-arrow {
   width: 45px;
   height: 45px;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #edc4a8;
   border-radius: 50%;
-  background: #e0e7ff;
-  color: #4f46e5;
+  background: #f5ddc9;
+  color: #a84f30;
   font-size: 24px;
   cursor: pointer;
   animation: arrowBounce 2s ease-in-out 2;
@@ -287,7 +287,7 @@
 }
 
 .scroll-arrow:hover {
-  background: #4f46e5;
+  background: #a84f30;
   color: white;
 }
 
