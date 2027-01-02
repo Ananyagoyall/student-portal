@@ -1,16 +1,17 @@
 import "./Home.css";
 import studyHero from "./assets/study-hero.png";
+
 function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
   return (
     <div className="home-page">
 
       {/* Homepage heading */}
       <div className="home-hero">
-<img
-  src={studyHero}
-  className="hero-illustration"
-  alt=""
-/>
+        <img
+          src={studyHero}
+          className="hero-illustration"
+          alt=""
+        />
         <h1>
           Your academic journey,
           <br />
@@ -18,8 +19,9 @@ function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
         </h1>
 
         <p>
-          Plan your grades, manage your attendance,
-          and prepare for exams — all in one place.
+          Plan your grades, manage your attendance, and prepare for exams.
+          <br />
+          All in one place.
         </p>
 
         {/* Animated scroll arrow */}
@@ -57,8 +59,6 @@ function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
         {/* GPA Predictor */}
         <article className="feature-card">
 
-          
-
           <h2>GPA Predictor</h2>
 
           <p>
@@ -77,8 +77,6 @@ function Home({ onOpenGpa, onOpenAttendance, onOpenPyq }) {
 
         {/* Attendance Calculator */}
         <article className="feature-card">
-
-          
 
           <h2>Attendance Calculator</h2>
 
