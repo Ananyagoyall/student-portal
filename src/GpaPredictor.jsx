@@ -17,7 +17,7 @@ function GpaPredictor() {
   const [branch, setBranch] = useState("");
   const [semester, setSemester] = useState("");
   const [cycle, setCycle] = useState("");
-  const [source, setSource] = useState("official");
+  const source = "official";
 
   const firstYear =
     semester !== "" && Number(semester) <= 2;
@@ -150,26 +150,6 @@ function GpaPredictor() {
             ))}
           </select>
         </label>
-
-        {branch === "CS (DS)" && (
-          <label>
-            Select Curriculum
-
-            <select
-              style={inputStyle}
-              value={source}
-              onChange={(e) => setSource(e.target.value)}
-            >
-              <option value="official">
-                Batch 2026–2030
-              </option>
-
-              <option value="reference">
-                Reference syllabus
-              </option>
-            </select>
-          </label>
-        )}
 
         {firstYear && (
           <label>
