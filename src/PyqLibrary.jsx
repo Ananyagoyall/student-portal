@@ -29,7 +29,7 @@ function PyqLibrary() {
             ...paper,
             id: `db-${paper.id}`,
             previewUrl: `${API_BASE_URL}/api/papers/${paper.id}/file`,
-downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
+            downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
           }))
         );
       })
@@ -37,13 +37,13 @@ downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
   }, []);
 
   const papers = [
-  ...approvedPapers,
-  ...localPapers.filter(
-    (paper) =>
-      import.meta.env.DEV ||
-      paper.file !== "pyqs/test-paper.pdf"
-  )
-];
+    ...approvedPapers,
+    ...localPapers.filter(
+      (paper) =>
+        import.meta.env.DEV ||
+        paper.file !== "pyqs/test-paper.pdf"
+    )
+  ];
 
   const branches = [
     ...new Set(
@@ -161,14 +161,6 @@ downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
 
         <PyqUpload />
 
-        <a
-          href="https://dsu-hub.vercel.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Browse the original DSU Hub library ↗
-        </a>
-
       </details>
 
       <p className="pyq-count">
@@ -224,21 +216,21 @@ downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
 
               </div>
             ) : paper.sourceUrl ? (
-  <div className="pyq-actions">
-    <a
-      className="pyq-preview"
-      href={paper.sourceUrl}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Find on DSU Hub
-    </a>
-  </div>
-) : (
-  <p className="pyq-status">
-    PDF not added yet
-  </p>
-)}
+              <div className="pyq-actions">
+                <a
+                  className="pyq-preview"
+                  href={paper.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Find on DSU Hub
+                </a>
+              </div>
+            ) : (
+              <p className="pyq-status">
+                PDF not added yet
+              </p>
+            )}
 
           </div>
         ))}
@@ -251,8 +243,6 @@ downloadUrl: `${API_BASE_URL}/api/papers/${paper.id}/file?download=1`
           <p>Try changing your search or filters.</p>
         </div>
       )}
-
-      
 
     </div>
   );
