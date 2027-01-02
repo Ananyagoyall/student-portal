@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import "./AttendanceCalculator.css";
 
@@ -51,6 +50,26 @@ function AttendanceCalculator() {
   const gaugeColor = meetsTarget
     ? "#059669"
     : "#d97706";
+
+  function blockNegativeKey(e) {
+    if (e.key === "-" || e.key === "e" || e.key === "E") {
+      e.preventDefault();
+    }
+  }
+
+  function handleChange(setter, max) {
+    return (e) => {
+      const value = e.target.value;
+      if (value === "") {
+        setter("");
+        return;
+      }
+      const num = Number(value);
+      if (num >= 0 && (max === undefined || num <= max)) {
+        setter(value);
+      }
+    };
+  }
 
   function reset() {
     setPercentage("");
@@ -117,9 +136,8 @@ function AttendanceCalculator() {
                 step="any"
                 placeholder="Enter percentage"
                 value={percentage}
-                onChange={(e) =>
-                  setPercentage(e.target.value)
-                }
+                onKeyDown={blockNegativeKey}
+                onChange={handleChange(setPercentage, 100)}
               />
             </label>
           )}
@@ -132,7 +150,8 @@ function AttendanceCalculator() {
               min="1"
               placeholder="Total classes"
               value={total}
-              onChange={(e) => setTotal(e.target.value)}
+              onKeyDown={blockNegativeKey}
+              onChange={handleChange(setTotal)}
             />
           </label>
 
@@ -146,9 +165,8 @@ function AttendanceCalculator() {
                 max={t || undefined}
                 placeholder="Classes attended"
                 value={attended}
-                onChange={(e) =>
-                  setAttended(e.target.value)
-                }
+                onKeyDown={blockNegativeKey}
+                onChange={handleChange(setAttended, t || undefined)}
               />
             </label>
           )}
@@ -160,9 +178,8 @@ function AttendanceCalculator() {
               type="number"
               min="0"
               value={missed}
-              onChange={(e) =>
-                setMissed(e.target.value)
-              }
+              onKeyDown={blockNegativeKey}
+              onChange={handleChange(setMissed)}
             />
           </label>
 
