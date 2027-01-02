@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import reference from "./data/dsu_subjects_easegpa.json";
 import curriculum from "./data/dsu_datascience_2026_2030.json";
@@ -203,8 +202,6 @@ function GpaPredictor() {
             color: "#64748b",
           }}
         >
-          <div style={{ fontSize: "42px" }}>🎓</div>
-
           <p>
             {branch && semester && firstYear && !cycle
               ? "Select your cycle to view subjects."
